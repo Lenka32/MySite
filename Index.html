@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Востриков Роман Сергеевич</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="controls">
+        <div class="music-panel">
+            <button id="musicBtn" class="icon-btn" aria-label="Включить/выключить музыку" title="Музыка">
+                <span id="musicIcon">🔇</span>
+            </button>
+            <input id="volumeSlider" class="volume-slider" type="range"
+                   min="0" max="100" value="50" aria-label="Громкость" title="Громкость">
+        </div>
+        <button id="themeBtn" class="icon-btn" aria-label="Сменить тему" title="Тема">
+            <span id="themeIcon">☀️</span>
+        </button>
+    </div>
+
+    <header>
+        <img src="images/photo.jpg" alt="Фото" class="avatar" onerror="this.style.display='none'">
+        <h1>Востриков Роман Сергеевич</h1>
+        <p class="subtitle">Человек с большим опытом за компьютером</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Обо мне</h2>
+            <p>
+                Быстро адаптируюсь к новым задачам. Обладаю большим опытом
+                работы за компьютером, с электроинструментом, стройкой и прочим.
+                Отношусь ко всем людям посредственно. Смысл жизни — просто жить.
+            </p>
+        </section>
+
+        <section>
+            <h2>Навыки</h2>
+            <ul>
+                <li>Быстрая адаптация к новым задачам</li>
+                <li>Большой опыт работы за компьютером</li>
+                <li>Работа с электроинструментом</li>
+                <li>Строительство и ремонт</li>
+                <li>Игровой опыт: 5000+ часов в Dota 2, сейчас осваиваю Deadlock</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Проекты</h2>
+            <p>
+                Сейчас проектирую и веду сайт с картой Корнилово —
+                с отображением значений радиации.
+            </p>
+	<section>
+		<h2>Контакты</h2>
+		<p>
+			Telegram: <a href="https://t.me/yanyuiyury" target="_blank" rel="noopener">@yanyuiyury</a><br>
+			ВКонтакте: <a href="https://vk.ru/uuuuuuuuuuueeeeee" target="_blank" rel="noopener">vk.ru/uuuuuuuuuuueeeeee</a><br>
+			Почта: <a href="mailto:Vostrikroman26@gmail.com">Vostrikroman26@gmail.com</a>
+		</p>
+	</section>
+    </main>
+
+    <footer>
+        <p>© 2026? Востриков Роман Сергеевич</p>
+    </footer>
+
+    <audio id="bgMusic" loop preload="none">
+        <source src="music/track.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
